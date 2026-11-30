@@ -40,4 +40,16 @@ public class Portfolio {
         return mostValuable;
     }
 
+    public Valuable getLeastValuable() {
+        Valuable leastValuable = null;
+
+        for (Valuable asset : assets) {
+            if (leastValuable == null || asset.getValue() < leastValuable.getValue()) {
+                leastValuable = asset;
+            }
+        }
+
+        return leastValuable;
+    }
+
 }
