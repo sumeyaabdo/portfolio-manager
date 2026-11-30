@@ -27,4 +27,17 @@ public class Portfolio {
 
         return total;
     }
+
+    public Valuable getMostValuable() {
+        Valuable mostValuable = null;
+
+        for (Valuable asset : assets) {
+            if (mostValuable == null || asset.getValue() > mostValuable.getValue()) {
+                mostValuable = asset;
+            }
+        }
+
+        return mostValuable;
+    }
+
 }
